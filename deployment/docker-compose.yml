@@ -15,7 +15,7 @@ services:
     restart: unless-stopped
 
   jackett:
-    image: lscr.io/linuxserver/jackett:0.24.3025
+    image: lscr.io/linuxserver/jackett:0.25.77
     container_name: jackett
     environment:
       - PUID=1000
